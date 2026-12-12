@@ -14,6 +14,7 @@ class PurePursuitController:
         self.max_lookahead = configuration.max_lookahead
         self.lookahead_speed_scale = configuration.lookahead_speed_scale
         self.steering_gain = configuration.steering_gain
+        self.wheelbase = configuration.wheelbase
         self.interpolation_points = configuration.interpolation_points
 
     def plan(self, pose_x, pose_y, pose_theta, current_speed, trajectory):
@@ -54,8 +55,9 @@ class PurePursuitController:
         lateral_error = np.dot(
             np.array([math.sin(-pose_theta), math.cos(-pose_theta)]), target - position
         )
-        error = 2.0 * lateral_error / actual_lookahead**2
-        steering = self.steering_gain * error
+        curvature = 2.0 * lateral_error / actual_lookahead**2
+        # v2: front wheel angle = atan(wheelbase * curvature). v1 used gain * curvature (gain 0.8 ~ 2.9x too large).
+        steering = self.steering_gain * math.atan(self.wheelbase * curvature)
         return float(steering), float(speed_values[index])
 
 

@@ -176,13 +176,15 @@ def vehicle_dynamics_st(x, u_init, mu, C_Sf, C_Sr, lf, lr, h, m, I, s_min, s_max
     return f
 
 @njit(cache=True)
-def pid(speed, steer, current_speed, current_steer, max_sv, max_a, max_v, min_v):
+def pid(speed, steer, current_speed, current_steer, max_sv, max_a, max_v, min_v, speed_tau=0.0):
     """
     Basic controller for speed/steer -> accl./steer vel.
 
         Args:
             speed (float): desired input speed
             steer (float): desired input steering angle
+            speed_tau (float, default=0.0): sim-v2, measured speed time constant in s.
+                If > 0, the forward accelerate gain is 1 / speed_tau. 0 keeps the original gain.
 
         Returns:
             accl (float): desired input acceleration
@@ -202,6 +204,9 @@ def pid(speed, steer, current_speed, current_steer, max_sv, max_a, max_v, min_v)
         if (vel_diff > 0):
             # accelerate
             kp = 10.0 * max_a / max_v
+            if speed_tau > 0.0:
+                # sim-v2: first order lag fitted to the real car (sysid_1204 bag)
+                kp = 1.0 / speed_tau
             accl = kp * vel_diff
         else:
             # braking

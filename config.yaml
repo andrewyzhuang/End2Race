@@ -26,14 +26,17 @@ expert:
   max_acceleration: 7.51
   max_lateral_acceleration: 10.29
   # retrain-v1: tan(max steer) / wheelbase = tan(0.5236) / 0.28 = 2.06 (was tan(0.4189) / 0.3302 = 1.35)
-  max_curvature: 2.06
+  # sim-v2: tan(0.29) / 0.28 = 1.06 (measured max steer)
+  max_curvature: 1.06
   soft_collision_clearance: 0.5
   collision_cost_weight: 5.0
   collision_cost_power: 2.0
   min_lookahead: 0.5
   max_lookahead: 2.5
   lookahead_speed_scale: 8.0
-  steering_gain: 0.8
+  # v2: steering = steering_gain * atan(wheelbase * curvature); v1 was 0.8 * curvature (bug)
+  steering_gain: 1.0
+  wheelbase: 0.28
   interpolation_points: 10
 
 # ----------------------------------------------------------------------------
@@ -45,7 +48,9 @@ opponent:
   min_lookahead: 0.5
   max_lookahead: 2.5
   lookahead_speed_scale: 8.0
-  steering_gain: 0.8
+  # v2: steering = steering_gain * atan(wheelbase * curvature); v1 was 0.8 * curvature (bug)
+  steering_gain: 1.0
+  wheelbase: 0.28
   interpolation_points: 10
 
 # ----------------------------------------------------------------------------
@@ -170,11 +175,11 @@ eval_multi:
 # Pipeline: retrain/run_all.sh (make_tracks -> collect -> train -> export).
 # ----------------------------------------------------------------------------
 retrain:
-  version: v1
+  version: v2
   seed: 2026
   # Parallel simulation processes for make_tracks and collect (about 0.5 GB RAM each, estimate).
   workers: 8
-  dataset_dir: dataset_retrain
+  dataset_dir: dataset_retrain_v2
   tracks:
   - BrandsHatch
   - Example
@@ -205,17 +210,22 @@ retrain:
     min_lookahead: 0.5
     max_lookahead: 2.0
     lookahead_speed_scale: 6.0
-    steering_gain: 0.8
+    # v2: steering = steering_gain * atan(wheelbase * curvature); v1 was 0.8 * curvature (bug)
+    steering_gain: 1.0
+    wheelbase: 0.28
     interpolation_points: 10
     reference_points: 15
   randomization:
     # Friction is sampled per episode. Kept near the ggv grip (10 m/s^2 ~ mu 1.02),
     # otherwise the expert drives faster than the grip allows and crashes.
-    mu_range: [0.95, 1.10]
+    # v2: random friction off (12/04 decision); v1 was [0.95, 1.10].
+    mu_range: [1.0489, 1.0489]
     # Delay between the expert action and the simulator, in control steps (1 step = 33 ms).
-    action_delay_steps: [0, 1]
+    # v2: no delay this round (Kaipo 12/11); v1 was [0, 1].
+    action_delay_steps: [0]
     # LiDAR noise is added to the recorded 180 beams for this fraction of episodes.
-    lidar_noise_probability: 0.5
+    # v2: extra LiDAR noise and dropout off (gym keeps 2 mm noise); v1 was 0.5.
+    lidar_noise_probability: 0.0
     lidar_noise_std_range_m: [0.0, 0.03]
     lidar_dropout_range: [0.0, 0.05]
   train:

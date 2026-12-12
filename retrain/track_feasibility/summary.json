@@ -1,0 +1,1177 @@
+{
+  "r_min_m": 0.9382975951496385,
+  "r_margin_m": 1.1259571141795661,
+  "lookaheads_m": [
+    0.4,
+    0.7,
+    1.0
+  ],
+  "variants": [
+    {
+      "variant": "Austin_w120",
+      "track": "Austin",
+      "width_m": 1.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 226.9,
+          "line_min_radius_m": 0.392,
+          "line_tight_corners": 4,
+          "drive_min_clearance_m": -0.026,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 2,
+          "line_wall_hits": 1,
+          "line_min_clearance_m": 0.009,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 226.9,
+          "line_min_radius_m": 0.443,
+          "line_tight_corners": 7,
+          "drive_min_clearance_m": 0.009,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 1,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.035,
+          "hit_points": []
+        }
+      },
+      "role": "eval"
+    },
+    {
+      "variant": "Austin_w170",
+      "track": "Austin",
+      "width_m": 1.7,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 323.2,
+          "line_min_radius_m": 0.58,
+          "line_tight_corners": 6,
+          "drive_min_clearance_m": 0.262,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.288,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 323.2,
+          "line_min_radius_m": 0.499,
+          "line_tight_corners": 5,
+          "drive_min_clearance_m": 0.375,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.375,
+          "hit_points": []
+        }
+      },
+      "role": "eval"
+    },
+    {
+      "variant": "Austin_w220",
+      "track": "Austin",
+      "width_m": 2.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 418.9,
+          "line_min_radius_m": 0.699,
+          "line_tight_corners": 2,
+          "drive_min_clearance_m": 0.545,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.594,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 418.9,
+          "line_min_radius_m": 0.685,
+          "line_tight_corners": 3,
+          "drive_min_clearance_m": 0.561,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.561,
+          "hit_points": []
+        }
+      },
+      "role": "eval"
+    },
+    {
+      "variant": "Hockenheim_w120",
+      "track": "Hockenheim",
+      "width_m": 1.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 195.1,
+          "line_min_radius_m": 0.314,
+          "line_tight_corners": 4,
+          "drive_min_clearance_m": 0.113,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.033,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 195.1,
+          "line_min_radius_m": 0.565,
+          "line_tight_corners": 5,
+          "drive_min_clearance_m": 0.047,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 1,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.106,
+          "hit_points": []
+        }
+      },
+      "role": "eval"
+    },
+    {
+      "variant": "Hockenheim_w170",
+      "track": "Hockenheim",
+      "width_m": 1.7,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 277.0,
+          "line_min_radius_m": 0.533,
+          "line_tight_corners": 2,
+          "drive_min_clearance_m": 0.533,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.42,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 277.0,
+          "line_min_radius_m": 0.726,
+          "line_tight_corners": 3,
+          "drive_min_clearance_m": 0.45,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.44,
+          "hit_points": []
+        }
+      },
+      "role": "eval"
+    },
+    {
+      "variant": "Hockenheim_w220",
+      "track": "Hockenheim",
+      "width_m": 2.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 359.0,
+          "line_min_radius_m": 0.622,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.774,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.748,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 358.8,
+          "line_min_radius_m": 0.554,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.627,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.654,
+          "hit_points": []
+        }
+      },
+      "role": "eval"
+    },
+    {
+      "variant": "MoscowRaceway_w120",
+      "track": "MoscowRaceway",
+      "width_m": 1.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 174.7,
+          "line_min_radius_m": 0.378,
+          "line_tight_corners": 4,
+          "drive_min_clearance_m": 0.2,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.224,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 174.4,
+          "line_min_radius_m": 0.364,
+          "line_tight_corners": 3,
+          "drive_min_clearance_m": 0.152,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.194,
+          "hit_points": []
+        }
+      },
+      "role": "eval"
+    },
+    {
+      "variant": "MoscowRaceway_w170",
+      "track": "MoscowRaceway",
+      "width_m": 1.7,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 248.1,
+          "line_min_radius_m": 0.74,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.372,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.414,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 248.0,
+          "line_min_radius_m": 0.636,
+          "line_tight_corners": 2,
+          "drive_min_clearance_m": 0.432,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.449,
+          "hit_points": []
+        }
+      },
+      "role": "eval"
+    },
+    {
+      "variant": "MoscowRaceway_w220",
+      "track": "MoscowRaceway",
+      "width_m": 2.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 321.5,
+          "line_min_radius_m": 0.662,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.78,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.802,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 321.6,
+          "line_min_radius_m": 0.706,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.757,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.78,
+          "hit_points": []
+        }
+      },
+      "role": "eval"
+    },
+    {
+      "variant": "Nuerburgring_w120",
+      "track": "Nuerburgring",
+      "width_m": 1.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 242.5,
+          "line_min_radius_m": 0.375,
+          "line_tight_corners": 2,
+          "drive_min_clearance_m": 0.327,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.327,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 242.4,
+          "line_min_radius_m": 0.465,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.203,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.245,
+          "hit_points": []
+        }
+      },
+      "role": "eval"
+    },
+    {
+      "variant": "Nuerburgring_w170",
+      "track": "Nuerburgring",
+      "width_m": 1.7,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 344.0,
+          "line_min_radius_m": 0.867,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.479,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.525,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 343.9,
+          "line_min_radius_m": 0.67,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.548,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.549,
+          "hit_points": []
+        }
+      },
+      "role": "eval"
+    },
+    {
+      "variant": "Nuerburgring_w220",
+      "track": "Nuerburgring",
+      "width_m": 2.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 445.4,
+          "line_min_radius_m": 1.142,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.754,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.784,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 445.5,
+          "line_min_radius_m": 1.151,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.784,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.814,
+          "hit_points": []
+        }
+      },
+      "role": "eval"
+    },
+    {
+      "variant": "BrandsHatch_w120",
+      "track": "BrandsHatch",
+      "width_m": 1.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 193.9,
+          "line_min_radius_m": 1.16,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.445,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.461,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 193.9,
+          "line_min_radius_m": 1.136,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.439,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.461,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "BrandsHatch_w170",
+      "track": "BrandsHatch",
+      "width_m": 1.7,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 274.9,
+          "line_min_radius_m": 1.832,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.723,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.738,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 275.0,
+          "line_min_radius_m": 1.51,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.74,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.769,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "BrandsHatch_w220",
+      "track": "BrandsHatch",
+      "width_m": 2.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 356.0,
+          "line_min_radius_m": 2.281,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 1.02,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 1.02,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 356.0,
+          "line_min_radius_m": 2.156,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 1.03,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 1.041,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Example_w120",
+      "track": "Example",
+      "width_m": 1.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 80.8,
+          "line_min_radius_m": 0.546,
+          "line_tight_corners": 3,
+          "drive_min_clearance_m": 0.323,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.348,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 81.0,
+          "line_min_radius_m": 0.439,
+          "line_tight_corners": 5,
+          "drive_min_clearance_m": 0.385,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.423,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Example_w170",
+      "track": "Example",
+      "width_m": 1.7,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 115.3,
+          "line_min_radius_m": 0.728,
+          "line_tight_corners": 2,
+          "drive_min_clearance_m": 0.723,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.749,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 115.1,
+          "line_min_radius_m": 0.807,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.714,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.741,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Example_w220",
+      "track": "Example",
+      "width_m": 2.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 149.4,
+          "line_min_radius_m": 1.217,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 1.059,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 1.094,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 149.4,
+          "line_min_radius_m": 1.116,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 1.059,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 1.094,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Oschersleben_w120",
+      "track": "Oschersleben",
+      "width_m": 1.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 141.7,
+          "line_min_radius_m": 1.152,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.234,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.243,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 141.4,
+          "line_min_radius_m": 0.95,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.117,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.136,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Oschersleben_w170",
+      "track": "Oschersleben",
+      "width_m": 1.7,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 200.9,
+          "line_min_radius_m": 1.268,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.427,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.447,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 201.0,
+          "line_min_radius_m": 1.276,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.487,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.514,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Oschersleben_w220",
+      "track": "Oschersleben",
+      "width_m": 2.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 260.3,
+          "line_min_radius_m": 1.523,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.691,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.725,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 260.3,
+          "line_min_radius_m": 1.445,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.725,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.742,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Sepang_w120",
+      "track": "Sepang",
+      "width_m": 1.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 264.7,
+          "line_min_radius_m": 0.389,
+          "line_tight_corners": 3,
+          "drive_min_clearance_m": 0.31,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.342,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 264.6,
+          "line_min_radius_m": 0.552,
+          "line_tight_corners": 2,
+          "drive_min_clearance_m": 0.277,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.329,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Sepang_w170",
+      "track": "Sepang",
+      "width_m": 1.7,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 375.6,
+          "line_min_radius_m": 0.683,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.648,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.685,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 375.7,
+          "line_min_radius_m": 0.968,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.63,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.657,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Sepang_w220",
+      "track": "Sepang",
+      "width_m": 2.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 486.5,
+          "line_min_radius_m": 1.147,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.942,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.955,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 486.3,
+          "line_min_radius_m": 1.14,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.895,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.907,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Shanghai_w120",
+      "track": "Shanghai",
+      "width_m": 1.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 267.8,
+          "line_min_radius_m": 0.528,
+          "line_tight_corners": 4,
+          "drive_min_clearance_m": 0.254,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.275,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 268.4,
+          "line_min_radius_m": 0.293,
+          "line_tight_corners": 4,
+          "drive_min_clearance_m": 0.197,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.283,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Shanghai_w170",
+      "track": "Shanghai",
+      "width_m": 1.7,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 381.1,
+          "line_min_radius_m": 0.334,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.644,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.664,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": "RuntimeError: At least two spline normals cross; check the input or increase the smoothing factor",
+          "length_m": 381.4,
+          "line_min_radius_m": 0.292,
+          "line_tight_corners": 2,
+          "drive_min_clearance_m": 0.623,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.673,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Shanghai_w220",
+      "track": "Shanghai",
+      "width_m": 2.2,
+      "directions": {
+        "cw": {
+          "error": "RuntimeError: At least two spline normals cross; check the input or increase the smoothing factor",
+          "length_m": 493.6,
+          "line_min_radius_m": 0.467,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.915,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.915,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": "RuntimeError: At least two spline normals cross; check the input or increase the smoothing factor",
+          "length_m": 493.6,
+          "line_min_radius_m": 0.437,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.929,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.941,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Sochi_w120",
+      "track": "Sochi",
+      "width_m": 1.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 251.4,
+          "line_min_radius_m": 0.75,
+          "line_tight_corners": 2,
+          "drive_min_clearance_m": 0.11,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.146,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 251.4,
+          "line_min_radius_m": 0.746,
+          "line_tight_corners": 3,
+          "drive_min_clearance_m": 0.091,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.1,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Sochi_w170",
+      "track": "Sochi",
+      "width_m": 1.7,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 357.0,
+          "line_min_radius_m": 0.966,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.402,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.402,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 357.4,
+          "line_min_radius_m": 0.675,
+          "line_tight_corners": 4,
+          "drive_min_clearance_m": 0.493,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.546,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Sochi_w220",
+      "track": "Sochi",
+      "width_m": 2.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 462.6,
+          "line_min_radius_m": 0.704,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.683,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.751,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 462.8,
+          "line_min_radius_m": 1.001,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.682,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.683,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "YasMarina_w120",
+      "track": "YasMarina",
+      "width_m": 1.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 213.1,
+          "line_min_radius_m": 0.136,
+          "line_tight_corners": 9,
+          "drive_min_clearance_m": -0.15,
+          "drive_wall_hits": 1,
+          "drive_close_calls": 6,
+          "line_wall_hits": 3,
+          "line_min_clearance_m": -0.038,
+          "hit_points": [
+            [
+              6.4,
+              38.5
+            ]
+          ]
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 213.0,
+          "line_min_radius_m": 0.173,
+          "line_tight_corners": 9,
+          "drive_min_clearance_m": -0.15,
+          "drive_wall_hits": 2,
+          "drive_close_calls": 6,
+          "line_wall_hits": 2,
+          "line_min_clearance_m": -0.11,
+          "hit_points": [
+            [
+              5.4,
+              39.0
+            ],
+            [
+              6.4,
+              39.1
+            ]
+          ]
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "YasMarina_w170",
+      "track": "YasMarina",
+      "width_m": 1.7,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 304.9,
+          "line_min_radius_m": 0.326,
+          "line_tight_corners": 9,
+          "drive_min_clearance_m": 0.291,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.268,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 304.6,
+          "line_min_radius_m": 0.412,
+          "line_tight_corners": 10,
+          "drive_min_clearance_m": 0.211,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.246,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "YasMarina_w220",
+      "track": "YasMarina",
+      "width_m": 2.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 395.1,
+          "line_min_radius_m": 0.63,
+          "line_tight_corners": 6,
+          "drive_min_clearance_m": 0.478,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.508,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 395.1,
+          "line_min_radius_m": 0.663,
+          "line_tight_corners": 9,
+          "drive_min_clearance_m": 0.478,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.493,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Zandvoort_w120",
+      "track": "Zandvoort",
+      "width_m": 1.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 210.9,
+          "line_min_radius_m": 0.843,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.128,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.145,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 210.9,
+          "line_min_radius_m": 0.897,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.157,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.184,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Zandvoort_w170",
+      "track": "Zandvoort",
+      "width_m": 1.7,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 299.3,
+          "line_min_radius_m": 0.946,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.442,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.482,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 299.3,
+          "line_min_radius_m": 0.777,
+          "line_tight_corners": 1,
+          "drive_min_clearance_m": 0.505,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.536,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    },
+    {
+      "variant": "Zandvoort_w220",
+      "track": "Zandvoort",
+      "width_m": 2.2,
+      "directions": {
+        "cw": {
+          "error": null,
+          "length_m": 387.5,
+          "line_min_radius_m": 1.12,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.719,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.729,
+          "hit_points": []
+        },
+        "ccw": {
+          "error": null,
+          "length_m": 387.6,
+          "line_min_radius_m": 1.289,
+          "line_tight_corners": 0,
+          "drive_min_clearance_m": 0.738,
+          "drive_wall_hits": 0,
+          "drive_close_calls": 0,
+          "line_wall_hits": 0,
+          "line_min_clearance_m": 0.748,
+          "hit_points": []
+        }
+      },
+      "role": "train"
+    }
+  ]
+}

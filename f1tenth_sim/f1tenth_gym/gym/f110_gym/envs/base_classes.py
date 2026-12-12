@@ -102,6 +102,10 @@ class RaceCar(object):
         # steering delay buffer
         self.steer_buffer = np.empty((0, ))
         self.steer_buffer_size = 2
+        # sim-v2: speed command delay buffer (size set in _set_actuator_params)
+        self.speed_buffer = np.empty((0, ))
+        self.speed_buffer_size = 0
+        self._set_actuator_params()
 
         # collision identifier
         self.in_collision = False
@@ -123,7 +127,8 @@ class RaceCar(object):
             RaceCar.side_distances = np.zeros((num_beams, ))
 
             dist_sides = params['width']/2.
-            dist_fr = (params['lf']+params['lr'])/2.
+            # sim-v2: half the car length (0.19 m), was half the wheelbase (0.14 m)
+            dist_fr = params.get('length', params['lf']+params['lr'])/2.
 
             for i in range(num_beams):
                 angle = -fov/2. + i*scan_ang_incr
@@ -165,7 +170,23 @@ class RaceCar(object):
             None
         """
         self.params = params
-    
+        self._set_actuator_params()
+
+    def _set_actuator_params(self):
+        """
+        sim-v2: read the measured actuator values from params (optional keys).
+        Missing keys keep the original gym behavior.
+            steer_delay_s: pure delay of the steering command (original: 2 physics steps)
+            speed_delay_s: pure delay of the speed command (original: 0)
+            speed_time_constant_s: speed first order lag (original: 0 = gain 10 a_max / v_max)
+            lidar_noise_std_m: LiDAR Gaussian noise (original: 0.01)
+        """
+        p = self.params
+        self.steer_buffer_size = int(round(p['steer_delay_s'] / self.time_step)) if 'steer_delay_s' in p else 2
+        self.speed_buffer_size = int(round(p.get('speed_delay_s', 0.0) / self.time_step))
+        self.speed_tau = float(p.get('speed_time_constant_s', 0.0))
+        self.lidar_noise_std = float(p.get('lidar_noise_std_m', 0.01))
+
     def set_map(self, map_path, map_ext):
         """
         Sets the map for scan simulator
@@ -198,6 +219,7 @@ class RaceCar(object):
         self.state[3] = velocity
         self.state[4] = pose[2]
         self.steer_buffer = np.empty((0, ))
+        self.speed_buffer = np.empty((0, ))
         # reset scan random generator
         self.scan_rng = np.random.default_rng(seed=self.seed)
 
@@ -271,7 +293,7 @@ class RaceCar(object):
 
         if self.in_collision and not self.is_ego:
             return RaceCar.scan_simulator.scan(
-                np.append(self.state[0:2], self.state[4]), self.scan_rng
+                np.append(self.state[0:2], self.state[4]), self.scan_rng, self.lidar_noise_std
             )
 
         # steering delay
@@ -284,9 +306,19 @@ class RaceCar(object):
             self.steer_buffer = self.steer_buffer[:-1]
             self.steer_buffer = np.append(raw_steer, self.steer_buffer)
 
+        # sim-v2: speed delay. Until the buffer is full, hold the current speed (no jump at reset).
+        raw_vel = vel
+        if self.speed_buffer_size > 0:
+            if self.speed_buffer.shape[0] < self.speed_buffer_size:
+                vel = self.state[3]
+                self.speed_buffer = np.append(raw_vel, self.speed_buffer)
+            else:
+                vel = self.speed_buffer[-1]
+                self.speed_buffer = self.speed_buffer[:-1]
+                self.speed_buffer = np.append(raw_vel, self.speed_buffer)
 
         # steering angle velocity input to steering velocity acceleration input
-        accl, sv = pid(vel, steer, self.state[3], self.state[2], self.params['sv_max'], self.params['a_max'], self.params['v_max'], self.params['v_min'])
+        accl, sv = pid(vel, steer, self.state[3], self.state[2], self.params['sv_max'], self.params['a_max'], self.params['v_max'], self.params['v_min'], self.speed_tau)
         
         if self.integrator is Integrator.RK4:
             # RK4 integration
@@ -411,7 +443,7 @@ class RaceCar(object):
             self.state[4] = self.state[4] + 2*np.pi
 
         # update scan
-        current_scan = RaceCar.scan_simulator.scan(np.append(self.state[0:2], self.state[4]), self.scan_rng)
+        current_scan = RaceCar.scan_simulator.scan(np.append(self.state[0:2], self.state[4]), self.scan_rng, self.lidar_noise_std)
 
         return current_scan
 
